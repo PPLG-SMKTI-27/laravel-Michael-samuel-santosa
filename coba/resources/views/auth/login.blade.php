@@ -20,7 +20,7 @@
 					<!-- mail icon -->
 					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 6.5C3 5.119 4.119 4 5.5 4h13c1.381 0 2.5 1.119 2.5 2.5v11c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 20 3 18.881 3 17.5v-11z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 6.5l-9 6-9-6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 				</span>
-				<input id="email" name="email" type="email" required autofocus placeholder="name@example.com" aria-label="Email" />
+				<input id="email" name="email" type="email" required autofocus placeholder="name@gmail.com" aria-label="Email" />
 			</div>
 
 			<div class="field">

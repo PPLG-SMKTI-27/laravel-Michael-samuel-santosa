@@ -4,9 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ProjectController;
 
 
-Route::get('/project', function () {
-    return view('project');
-})->name('project');
+Route::get('/project', [ProjectController::class, 'projects'])->name('project');
 
 Route::get('/login', [ProjectController::class, 'login'])->name('login');
 Route::post('/login', [ProjectController::class, 'auth'])->name('login.auth');

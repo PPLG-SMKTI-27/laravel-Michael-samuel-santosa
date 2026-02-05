@@ -27,7 +27,11 @@ class ProjectController extends Controller
             'about' => 'I  enjoy creating interactive UIs, optimizing performance, and learning new web technologies.',
             'skills' => $skills];
 
-        return view('portfolio.index',$data);
+        // ambil semua projek dari database dan kirim ke view
+        $projects = Project::all();
+        $data['projects'] = $projects;
+
+        return view('portfolio.index', $data);
     }
 
     public function login()
@@ -54,5 +58,11 @@ class ProjectController extends Controller
     {
         $request->session()->forget('authenticated');
         return redirect()->route('login');
+    }
+
+    public function projects()
+    {
+        $projects = Project::all();
+        return view('project', ['projects' => $projects]);
     }
 }

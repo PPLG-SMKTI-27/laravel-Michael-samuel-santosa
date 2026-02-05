@@ -12,27 +12,7 @@
 <body>
     @unless(request()->routeIs('login'))
     <header>
-        <div class="container">
-            <div class="brand">
-                <div class="logo">MS</div>
-                <div>
-                    <div class="brand-name">Michael Samuel</div>
-                    <div class="brand-role">Frontend Developer</div>
-                </div>
-            </div>
-            <nav>
-                <a href="{{ route('portfolio') }}">Home</a>
-                <a href="{{ route('project') }}">Project</a>
-                @if(session('authenticated'))
-                    <form method="POST" action="{{ route('logout') }}" style="display:inline">
-                        @csrf
-                        <button class="cta secondary" type="submit">Logout</button>
-                    </form>
-                @else
-                    <a href="{{ route('login') }}" class="cta secondary">Login</a>
-                @endif
-            </nav>
-        </div>
+        
     </header>
     @endunless
 
